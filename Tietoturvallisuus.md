@@ -61,3 +61,16 @@ Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
 * Hyväksytään riski, otataan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
 * Pienennetään riskiä, tehdään varatoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
+
+# RASEKO:n tietojärjestelmät
+
+Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet-yhteyksistä vasta 3 vuoden välein kilpailutettava operaattori.
+
+![RasekonTietojärjestelmät](https://user-images.githubusercontent.com/97281153/187894930-94b77ab7-fde4-47ea-8939-2a8d6e80d6d1.png)
+
+## Riskikartoitus
+Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
+* "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden."
+* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
+
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tpahtumien (incident väliset yhteydet saadaan näkyviin.
