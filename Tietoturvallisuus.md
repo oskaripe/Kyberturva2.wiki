@@ -40,3 +40,24 @@ Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
 * Sietämätön riski
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+## Riskin realisoitumisen todennäköisyys
+Miten usein riski todennäkösesti realisoituu esim.
+
+* Äärimmäisen harvoin 0 pistettä
+* n. viiden vuoden sisällä 1 pistettä
+* Vuoden-parin välein 2 pistettä
+* Useammin 3 pistettä
+
+
+![Riskienvaluointitaulukko](https://user-images.githubusercontent.com/97281153/187873344-2ba234af-4370-44bf-887d-2594c8667e5a.png)
+
+Organisaation ylin johto määrittelee riskin rajat eli kuinka yleinen tai vaikutuksiltaansuuri riski voidaan hyväksyä.
+
+## Riskeihin varautuminen
+
+Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
+
+* Hyväksytään riski, otataan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
+* Pienennetään riskiä, tehdään varatoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
