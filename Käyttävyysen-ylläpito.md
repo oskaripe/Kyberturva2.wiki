@@ -30,3 +30,5 @@ tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen
 3. Tapahtumankäsittelyä (transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD, Create, Update) kirjoitetaan tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon (transaction log), joka sijoitetaan eri fyysiselle levylle tai palvelimelle kuin varsinainen tietokanta.
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + jäntäloki (tail log)
+
+**Palauttamista pitää säännöllisesti testata testiympäristössä**, varmistus median sisältö pitää myös verrata alkuperäiseen mediaan -> verify 
