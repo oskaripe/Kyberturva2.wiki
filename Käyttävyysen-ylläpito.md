@@ -21,4 +21,4 @@ ottamiseen tarvittava aika kasvaaa ja kaikkia järjestelmiä ei voi käyttää s
 ### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
-1. VikaSietoisilla levyalijärjestelmä
+1. Vikasietoisilla levy alijärjestelmä -> **RAID** (Redundant Array of Inexpensive Disks), esim peilaus (mirroring) tai kahdennus (duplexing)
